@@ -14,4 +14,4 @@
 
 위의 주제들을 살펴보실 수 있습니다.
 
-<iframe src="https://player.vimeo.com/video/710827061?h=4779c0efd3" width="640" height="360" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe>
+[영상으로 깃허브 사용법 알아보기](https://vimeo.com/710827061)
