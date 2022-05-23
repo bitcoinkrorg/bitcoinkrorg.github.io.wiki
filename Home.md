@@ -3,7 +3,7 @@
 비트코인코리아 컨텐츠에 직접 참여하실 수 있는 공간입니다.
 
 기초적인 깃허브 사용법을 알면 간편하게 사용하실 수 있습니다.  <br>
-사용법을 모르신다면 [bitcoinkrtest](https://github.com/bitcoinkrorg/bitcoinkrtest) 테스팅 페이지로 이동하여 wiki 에서 사용법을 배우고 테스트 해보실 수 있습니다.
+사용법을 모르신다면 옆 목차에서 깃허브 사용을 선택하셔서 읽어보실 수 있으며, [bitcoinkrtest](https://github.com/bitcoinkrorg/bitcoinkrtest) 테스팅 페이지로 이동하여 깃허브 사용을 연습해보실 수 있습니다.
 
 ## 목차
 
